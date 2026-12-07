@@ -1,0 +1,66 @@
+[
+ {
+  "n": 6,
+  "time": 0.002934900112450123,
+  "nodes": 668,
+  "pruned": 380,
+  "complete": true,
+  "front": 4
+ },
+ {
+  "n": 7,
+  "time": 0.010459299897775054,
+  "nodes": 2141,
+  "pruned": 1333,
+  "complete": true,
+  "front": 6
+ },
+ {
+  "n": 8,
+  "time": 0.03350250003859401,
+  "nodes": 7020,
+  "pruned": 4959,
+  "complete": true,
+  "front": 7
+ },
+ {
+  "n": 9,
+  "time": 0.20957159996032715,
+  "nodes": 24785,
+  "pruned": 18245,
+  "complete": true,
+  "front": 17
+ },
+ {
+  "n": 10,
+  "time": 0.700112400110811,
+  "nodes": 80789,
+  "pruned": 62609,
+  "complete": true,
+  "front": 17
+ },
+ {
+  "n": 11,
+  "time": 2.0702198001090437,
+  "nodes": 213518,
+  "pruned": 172687,
+  "complete": true,
+  "front": 16
+ },
+ {
+  "n": 12,
+  "time": 7.025508899940178,
+  "nodes": 604321,
+  "pruned": 516381,
+  "complete": true,
+  "front": 20
+ },
+ {
+  "n": 13,
+  "time": 20.15312539995648,
+  "nodes": 1689810,
+  "pruned": 1483796,
+  "complete": true,
+  "front": 25
+ }
+]

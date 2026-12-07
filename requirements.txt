@@ -1,0 +1,3 @@
+# Algoritmos, pruebas y experimentos usan únicamente la biblioteca estándar de Python.
+# matplotlib sólo se usa en bench/analyze.py para generar las figuras.
+matplotlib>=3.7
